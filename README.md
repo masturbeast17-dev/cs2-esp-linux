@@ -1,4 +1,4 @@
-# cs2-esp
+# cs2-esp-linux
 
 External ESP overlay for Counter-Strike 2 on Linux: no injection, no game files
 patched. A separate process reads the game's memory through `/proc/<pid>/mem`,
